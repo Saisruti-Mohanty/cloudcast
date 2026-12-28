@@ -16,8 +16,7 @@ import streamlit as st
 ROOT = Path(__file__).resolve().parent
 SEARCH_DIRS = [ROOT, ROOT / "artifacts", ROOT / "data"]
 
-# Change to "$" if your Sales column is in dollars. No conversion is performed.
-CURRENCY = "₹"
+CURRENCY = "$"
 
 MODELS = ["ARIMA", "SARIMA", "Linear Regression", "Random Forest", "XGBoost", "LSTM"]
 COLORS = ["#1f4fd8", "#5aa9e6", "#14305f", "#8ec5f4", "#6c7fd8", "#3b82a6", "#a9bfdc"]
